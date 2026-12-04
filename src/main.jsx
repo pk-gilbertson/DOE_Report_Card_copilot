@@ -1,3 +1,0 @@
-import React from 'react';import ReactDOM from 'react-dom/client';import {HashRouter} from 'react-router-dom';import App from './App';import './styles.css';
-if(import.meta.env.DEV){import('axe-core').then(({default:axe})=>axe.run().then(r=>{if(r.violations.length) console.warn('axe accessibility findings',r.violations)}));}
-ReactDOM.createRoot(document.getElementById('root')).render(<React.StrictMode><HashRouter><App/></HashRouter></React.StrictMode>);
