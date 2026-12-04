@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Normalized school collection",
+  "type": [
+    "array",
+    "object"
+  ],
+  "description": "The release supports a direct array or an object with a schools array. School records use stable id, name, district, grades, and years properties."
+}

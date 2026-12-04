@@ -1,0 +1,12 @@
+{
+  "publisher": "South Dakota Department of Education",
+  "releaseCoverage": "2021-2022 through 2025-2026",
+  "sourceFamilies": [
+    "School Expenditures",
+    "School Results",
+    "Staffing Results",
+    "State Assessment Results",
+    "Subgroup Results"
+  ],
+  "normalizationNotes": "Official workbook values normalized to a stable school-year JSON contract; no modeled or synthetic values."
+}

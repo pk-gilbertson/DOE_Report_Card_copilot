@@ -1,0 +1,10 @@
+{
+  "validatedAt": "2026-12-04T23:09:02.937145+00:00",
+  "schoolCount": 871,
+  "stateKeys": [
+    "groups",
+    "metadata"
+  ],
+  "errors": [],
+  "status": "PASS"
+}
