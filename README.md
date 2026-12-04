@@ -1,16 +1,22 @@
-# Drag-and-drop GitHub Pages edition
+# South Dakota Report Card Explorer, vanilla JS
 
-This version requires no npm, Vite, React build, `.github` folder, workflow, or server.
+This drop-in static site replaces the earlier School Explorer with a unified **Report Card Explorer**.
 
-## Publish
-1. Delete the existing repository contents, or use a new repository.
-2. Upload the **contents of this folder** to the repository root. Do not upload the containing folder itself.
-3. Confirm the repository root contains `index.html`, `app.js`, `styles.css`, and `data/`.
-4. In GitHub: Settings → Pages → Build and deployment → **Deploy from a branch**.
-5. Select branch `main`, folder `/(root)`, then Save.
-6. Wait for the Pages deployment, then hard-refresh the site.
+## Included
+- query-string-backed facets and search
+- shareable query URL
+- named saved views in browser local storage
+- cohort summary and coverage workflow
+- configurable school-year CSV export
+- Schools, Measures, Cohort builder, and Downloads tabs
 
-The site uses hash routes such as `#schools`, so refreshes work on GitHub Pages. All asset paths are relative and work under a repository subdirectory.
+## Run locally
+Serve the repository root over HTTP, for example:
 
-## Important
-This is a prototype. Data is sample data and must not be used for reporting or decisions. Forms are nonfunctional. Replace content and data only after approval.
+```bash
+python3 -m http.server 8080
+```
+
+Open `http://localhost:8080/#explorer`.
+
+Do not open `index.html` directly from the file system because browser security rules may block JSON fetches.
