@@ -1,41 +1,30 @@
-# South Dakota School Report Card interactive prototype
+# Report Card Explorer update
 
-A static, Pathways-inspired and ServiceNow-grounded prototype with five experiences:
+This is an **overlay update** for the existing data-populated South Dakota School Report Card prototype.
 
-1. Report Card search
-2. School explorer
-3. School report-card profile
-4. Review schools together
-5. South Dakota education explorer
+## Why it is an overlay
 
-## GitHub Pages deployment
+The update reuses the existing normalized files:
 
-No npm, build, `.github` folder, workflow, API key, or server is required.
+- `data/state.json`
+- `data/schools.json`
 
-1. Back up the existing repository.
-2. Extract this ZIP.
-3. Upload the **contents** of the extracted folder to the repository root.
-4. Confirm `index.html`, `app.js`, `styles.css`, and `data/` are directly at the root.
-5. Settings → Pages → Deploy from a branch → `main` → `/(root)`.
-6. Save and hard-refresh after deployment.
+Do not delete the existing `data` folder.
 
-## Local review
+## Install on GitHub
 
-```bash
-python -m http.server 8000
-```
+1. Back up the repository.
+2. Keep the existing `data/` folder unchanged.
+3. Replace the root `index.html`, `app.js`, and `styles.css` with the three files in this package.
+4. Keep GitHub Pages configured for `main` and `/(root)`.
+5. Hard-refresh the deployed site.
 
-Open `http://localhost:8000/#home`.
+## Main change
 
-## Data coverage
+Report Card Search, School Explorer, statewide exploration, and download tools are consolidated into one **Report Card Explorer** with three tabs:
 
-Statewide trends include available reporting years through 2025–2026. School explorer/profile data in this static build uses the locally available 2020–2021 through 2023–2024 workbooks. Suppressed values remain unavailable.
+1. Explore schools
+2. Explore statewide measures
+3. Build a download
 
-## ServiceNow implementation map
-
-- Search: configurable search widget or Data Broker-backed component
-- Explorer: filter widget + repeating record cards
-- Profile: record page with tabbed/accordion sections
-- Review workspace: two record selectors + reusable measure table
-- State explorer: native summary cards plus embedded Power BI for deeper analysis
-- URL state: query parameters or portal route parameters
+The selected filters form a cohort, update visual summaries, and carry into CSV generation.
