@@ -1,0 +1,112 @@
+{
+  "metadata": {
+    "status": "official public downloads supplied by user",
+    "years": [
+      "2024-2025",
+      "2025-2026"
+    ],
+    "retrievedDate": "2026-12-04",
+    "notes": "Asterisks and blanks are stored as null and displayed as suppressed or unavailable. State summaries use the All Districts / All Schools / All Students rows."
+  },
+  "assessments": [
+    {
+      "metric": "English language arts proficiency",
+      "2024-2025": 51.62,
+      "2025-2026": 49.72,
+      "denominator2025": 70995.0,
+      "denominator2026": 70540.0
+    },
+    {
+      "metric": "Mathematics proficiency",
+      "2024-2025": 44.25,
+      "2025-2026": 44.51,
+      "denominator2025": 71002.0,
+      "denominator2026": 70624.0
+    },
+    {
+      "metric": "Science proficiency",
+      "2024-2025": 44.41,
+      "2025-2026": 42.92,
+      "denominator2025": 30016.0,
+      "denominator2026": 29333.0
+    }
+  ],
+  "environment": [
+    {
+      "metric": "Attendance rate",
+      "2024-2025": 79.52,
+      "2025-2026": 80.06
+    },
+    {
+      "metric": "Chronic absenteeism rate",
+      "2024-2025": 20.29,
+      "2025-2026": 19.76
+    },
+    {
+      "metric": "FAY attendance rate",
+      "2024-2025": 87.18,
+      "2025-2026": 87.56
+    }
+  ],
+  "completion": [
+    {
+      "metric": "Completion rate",
+      "2024-2025": 91.26,
+      "2025-2026": 91.3
+    },
+    {
+      "metric": "Dropout rate",
+      "2024-2025": 2.65,
+      "2025-2026": 2.39
+    },
+    {
+      "metric": "On-time graduation rate",
+      "2024-2025": 86.07,
+      "2025-2026": 87.75
+    }
+  ],
+  "readiness": [
+    {
+      "metric": "Assessment and coursework readiness",
+      "2024-2025": 55.44,
+      "2025-2026": 53.58
+    },
+    {
+      "metric": "Assessment or coursework readiness",
+      "2024-2025": 19.82,
+      "2025-2026": 19.7
+    },
+    {
+      "metric": "Assessment readiness",
+      "2024-2025": 59.6,
+      "2025-2026": 57.13
+    },
+    {
+      "metric": "Coursework readiness",
+      "2024-2025": 71.1,
+      "2025-2026": 69.73
+    }
+  ],
+  "growth": [
+    {
+      "metric": "ELA growth, all students",
+      "2024-2025": 56.14,
+      "2025-2026": 55.29
+    },
+    {
+      "metric": "ELA growth, lowest quartile",
+      "2024-2025": 31.44,
+      "2025-2026": 31.17
+    },
+    {
+      "metric": "Math growth, all students",
+      "2024-2025": 50.83,
+      "2025-2026": 50.69
+    },
+    {
+      "metric": "Math growth, lowest quartile",
+      "2024-2025": 30.39,
+      "2025-2026": 30.57
+    }
+  ]
+}
