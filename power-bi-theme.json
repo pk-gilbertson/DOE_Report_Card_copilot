@@ -1,0 +1,20 @@
+{
+  "name": "South Dakota DOE Report Card - Recommended Approximation",
+  "dataColors": [
+    "#1769AA",
+    "#C99220",
+    "#397A65",
+    "#7A5A92",
+    "#5C6F7B",
+    "#A75445"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#202B33",
+  "tableAccent": "#1769AA",
+  "good": "#18724B",
+  "neutral": "#8A5A00",
+  "bad": "#B42318",
+  "maximum": "#12395B",
+  "center": "#DCEEF8",
+  "minimum": "#F4F7F9"
+}
