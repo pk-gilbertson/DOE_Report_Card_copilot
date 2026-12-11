@@ -1,0 +1,10 @@
+﻿measure_id,topic,name,unit,population,plain_definition,technical_definition,official
+ela,Achievement,English language arts proficiency,percent,All Students,The percentage of students in the reported group meeting the published English language arts proficiency definition.,"Published proficiency rate for the selected entity, year and All Students reporting group.",True
+math,Achievement,Mathematics proficiency,percent,All Students,The percentage of students in the reported group meeting the published mathematics proficiency definition.,"Published mathematics proficiency rate for the selected entity, year and All Students reporting group.",True
+science,Achievement,Science proficiency,percent,All Students,The percentage of students in the reported group meeting the published science proficiency definition.,"Published science proficiency rate for the selected entity, year and All Students reporting group.",True
+grad,Success,On-time graduation rate,percent,Graduation cohort,The percentage of students in the reported cohort graduating on time.,Published on-time graduation rate. Graduation and completion use distinct definitions.,True
+completion,Success,High school completion rate,percent,Completion cohort,The percentage of students in the reported cohort completing high school under the published definition.,Published completion rate; not interchangeable with on-time graduation.,True
+ccr,Success,Assessment or coursework readiness,percent,Readiness cohort,The percentage meeting the published assessment or coursework readiness definition.,Published assessment-or-coursework readiness rate.,True
+attendance,Context,Attendance rate,percent,All Students,The published attendance rate for the selected reporting population.,Published attendance rate.,True
+spending,Context,Total per-student expenditures,dollars,Fall enrollment,Published total expenditures per student.,Total expenditures divided according to the published per-student methodology.,True
+teachers,Context,Teacher count,count,Educators,Published full-time-equivalent teacher count.,Published teacher FTE count.,True

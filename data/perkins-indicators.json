@@ -1,0 +1,182 @@
+[
+  {
+    "reporting_year": "2020-2021",
+    "indicator": "Credential attainment",
+    "value": 61.0,
+    "target": 65,
+    "unit": "percent",
+    "data_status": "synthetic",
+    "disclosure": "Demonstration data; not an official South Dakota DOE result."
+  },
+  {
+    "reporting_year": "2020-2021",
+    "indicator": "Placement",
+    "value": 74.0,
+    "target": 78,
+    "unit": "percent",
+    "data_status": "synthetic",
+    "disclosure": "Demonstration data; not an official South Dakota DOE result."
+  },
+  {
+    "reporting_year": "2020-2021",
+    "indicator": "Postsecondary credit",
+    "value": 38.0,
+    "target": 42,
+    "unit": "percent",
+    "data_status": "synthetic",
+    "disclosure": "Demonstration data; not an official South Dakota DOE result."
+  },
+  {
+    "reporting_year": "2020-2021",
+    "indicator": "Nontraditional concentration",
+    "value": 24.0,
+    "target": 28,
+    "unit": "percent",
+    "data_status": "synthetic",
+    "disclosure": "Demonstration data; not an official South Dakota DOE result."
+  },
+  {
+    "reporting_year": "2021-2022",
+    "indicator": "Credential attainment",
+    "value": 62.4,
+    "target": 65,
+    "unit": "percent",
+    "data_status": "synthetic",
+    "disclosure": "Demonstration data; not an official South Dakota DOE result."
+  },
+  {
+    "reporting_year": "2021-2022",
+    "indicator": "Placement",
+    "value": 75.4,
+    "target": 78,
+    "unit": "percent",
+    "data_status": "synthetic",
+    "disclosure": "Demonstration data; not an official South Dakota DOE result."
+  },
+  {
+    "reporting_year": "2021-2022",
+    "indicator": "Postsecondary credit",
+    "value": 39.4,
+    "target": 42,
+    "unit": "percent",
+    "data_status": "synthetic",
+    "disclosure": "Demonstration data; not an official South Dakota DOE result."
+  },
+  {
+    "reporting_year": "2021-2022",
+    "indicator": "Nontraditional concentration",
+    "value": 25.4,
+    "target": 28,
+    "unit": "percent",
+    "data_status": "synthetic",
+    "disclosure": "Demonstration data; not an official South Dakota DOE result."
+  },
+  {
+    "reporting_year": "2022-2023",
+    "indicator": "Credential attainment",
+    "value": 63.8,
+    "target": 65,
+    "unit": "percent",
+    "data_status": "synthetic",
+    "disclosure": "Demonstration data; not an official South Dakota DOE result."
+  },
+  {
+    "reporting_year": "2022-2023",
+    "indicator": "Placement",
+    "value": 76.8,
+    "target": 78,
+    "unit": "percent",
+    "data_status": "synthetic",
+    "disclosure": "Demonstration data; not an official South Dakota DOE result."
+  },
+  {
+    "reporting_year": "2022-2023",
+    "indicator": "Postsecondary credit",
+    "value": 40.8,
+    "target": 42,
+    "unit": "percent",
+    "data_status": "synthetic",
+    "disclosure": "Demonstration data; not an official South Dakota DOE result."
+  },
+  {
+    "reporting_year": "2022-2023",
+    "indicator": "Nontraditional concentration",
+    "value": 26.8,
+    "target": 28,
+    "unit": "percent",
+    "data_status": "synthetic",
+    "disclosure": "Demonstration data; not an official South Dakota DOE result."
+  },
+  {
+    "reporting_year": "2023-2024",
+    "indicator": "Credential attainment",
+    "value": 65.2,
+    "target": 65,
+    "unit": "percent",
+    "data_status": "synthetic",
+    "disclosure": "Demonstration data; not an official South Dakota DOE result."
+  },
+  {
+    "reporting_year": "2023-2024",
+    "indicator": "Placement",
+    "value": 78.2,
+    "target": 78,
+    "unit": "percent",
+    "data_status": "synthetic",
+    "disclosure": "Demonstration data; not an official South Dakota DOE result."
+  },
+  {
+    "reporting_year": "2023-2024",
+    "indicator": "Postsecondary credit",
+    "value": 42.2,
+    "target": 42,
+    "unit": "percent",
+    "data_status": "synthetic",
+    "disclosure": "Demonstration data; not an official South Dakota DOE result."
+  },
+  {
+    "reporting_year": "2023-2024",
+    "indicator": "Nontraditional concentration",
+    "value": 28.2,
+    "target": 28,
+    "unit": "percent",
+    "data_status": "synthetic",
+    "disclosure": "Demonstration data; not an official South Dakota DOE result."
+  },
+  {
+    "reporting_year": "2024-2025",
+    "indicator": "Credential attainment",
+    "value": 66.6,
+    "target": 65,
+    "unit": "percent",
+    "data_status": "synthetic",
+    "disclosure": "Demonstration data; not an official South Dakota DOE result."
+  },
+  {
+    "reporting_year": "2024-2025",
+    "indicator": "Placement",
+    "value": 79.6,
+    "target": 78,
+    "unit": "percent",
+    "data_status": "synthetic",
+    "disclosure": "Demonstration data; not an official South Dakota DOE result."
+  },
+  {
+    "reporting_year": "2024-2025",
+    "indicator": "Postsecondary credit",
+    "value": 43.6,
+    "target": 42,
+    "unit": "percent",
+    "data_status": "synthetic",
+    "disclosure": "Demonstration data; not an official South Dakota DOE result."
+  },
+  {
+    "reporting_year": "2024-2025",
+    "indicator": "Nontraditional concentration",
+    "value": 29.6,
+    "target": 28,
+    "unit": "percent",
+    "data_status": "synthetic",
+    "disclosure": "Demonstration data; not an official South Dakota DOE result."
+  }
+]

@@ -1,0 +1,7 @@
+﻿entity_id,entity_type,name,district,community,grades
+SD,state,South Dakota,,Statewide,K–12
+06001,district,Aberdeen 06-1,,Aberdeen,K–12
+06001-01,school,Central High School - 01,Aberdeen 06-1,Aberdeen,9–12
+06001-05,school,C.C. Lee Elementary - 05,Aberdeen 06-1,Aberdeen,K–5
+06001-02,school,Holgate Middle School - 02,Aberdeen 06-1,Aberdeen,6–8
+06001-03,school,Simmons Middle School - 03,Aberdeen 06-1,Aberdeen,6–8

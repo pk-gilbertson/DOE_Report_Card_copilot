@@ -1,0 +1,6 @@
+﻿category,check,status,detail
+Schema,Required fields present,Pass,All public CSVs include reporting year and data status.
+Privacy,Student-level records absent,Pass,Package contains aggregate records only.
+Synthetic data,Perkins labeling,Pass,Every Perkins record is marked synthetic and includes disclosure.
+Source access,Complete binary inventory,Warning,Full SharePoint workbook binaries were not available in this build environment.
+Comparability,Production trend approval,Review required,DOE must confirm comparability before public publication.

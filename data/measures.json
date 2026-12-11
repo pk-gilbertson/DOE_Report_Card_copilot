@@ -1,65 +1,92 @@
 [
   {
-    "id": "ela",
+    "measure_id": "ela",
+    "topic": "Achievement",
     "name": "English language arts proficiency",
     "unit": "percent",
-    "definition": "Percentage of students in the reported group meeting the published proficiency definition.",
-    "population": "All Students"
+    "population": "All Students",
+    "plain_definition": "The percentage of students in the reported group meeting the published English language arts proficiency definition.",
+    "technical_definition": "Published proficiency rate for the selected entity, year and All Students reporting group.",
+    "official": true
   },
   {
-    "id": "math",
+    "measure_id": "math",
+    "topic": "Achievement",
     "name": "Mathematics proficiency",
     "unit": "percent",
-    "definition": "Percentage of students in the reported group meeting the published mathematics proficiency definition.",
-    "population": "All Students"
+    "population": "All Students",
+    "plain_definition": "The percentage of students in the reported group meeting the published mathematics proficiency definition.",
+    "technical_definition": "Published mathematics proficiency rate for the selected entity, year and All Students reporting group.",
+    "official": true
   },
   {
-    "id": "science",
+    "measure_id": "science",
+    "topic": "Achievement",
     "name": "Science proficiency",
     "unit": "percent",
-    "definition": "Percentage of students in the reported group meeting the published science proficiency definition.",
-    "population": "All Students"
+    "population": "All Students",
+    "plain_definition": "The percentage of students in the reported group meeting the published science proficiency definition.",
+    "technical_definition": "Published science proficiency rate for the selected entity, year and All Students reporting group.",
+    "official": true
   },
   {
-    "id": "attendance",
-    "name": "Attendance rate",
-    "unit": "percent",
-    "definition": "Published attendance rate for the reporting population.",
-    "population": "All Students"
-  },
-  {
-    "id": "grad",
+    "measure_id": "grad",
+    "topic": "Success",
     "name": "On-time graduation rate",
     "unit": "percent",
-    "definition": "Published on-time graduation rate for the reported cohort.",
-    "population": "All Students"
+    "population": "Graduation cohort",
+    "plain_definition": "The percentage of students in the reported cohort graduating on time.",
+    "technical_definition": "Published on-time graduation rate. Graduation and completion use distinct definitions.",
+    "official": true
   },
   {
-    "id": "completion",
-    "name": "Completion rate",
+    "measure_id": "completion",
+    "topic": "Success",
+    "name": "High school completion rate",
     "unit": "percent",
-    "definition": "Published high-school completion rate for the reported cohort.",
-    "population": "All Students"
+    "population": "Completion cohort",
+    "plain_definition": "The percentage of students in the reported cohort completing high school under the published definition.",
+    "technical_definition": "Published completion rate; not interchangeable with on-time graduation.",
+    "official": true
   },
   {
-    "id": "ccr",
+    "measure_id": "ccr",
+    "topic": "Success",
     "name": "Assessment or coursework readiness",
     "unit": "percent",
-    "definition": "Percentage meeting the published assessment or coursework readiness definition.",
-    "population": "All Students"
+    "population": "Readiness cohort",
+    "plain_definition": "The percentage meeting the published assessment or coursework readiness definition.",
+    "technical_definition": "Published assessment-or-coursework readiness rate.",
+    "official": true
   },
   {
-    "id": "spending",
+    "measure_id": "attendance",
+    "topic": "Context",
+    "name": "Attendance rate",
+    "unit": "percent",
+    "population": "All Students",
+    "plain_definition": "The published attendance rate for the selected reporting population.",
+    "technical_definition": "Published attendance rate.",
+    "official": true
+  },
+  {
+    "measure_id": "spending",
+    "topic": "Context",
     "name": "Total per-student expenditures",
     "unit": "dollars",
-    "definition": "Published total per-student expenditures.",
-    "population": "Enrollment"
+    "population": "Fall enrollment",
+    "plain_definition": "Published total expenditures per student.",
+    "technical_definition": "Total expenditures divided according to the published per-student methodology.",
+    "official": true
   },
   {
-    "id": "teachers",
-    "name": "Teachers count",
+    "measure_id": "teachers",
+    "topic": "Context",
+    "name": "Teacher count",
     "unit": "count",
-    "definition": "Published full-time-equivalent teacher count.",
-    "population": "Educators"
+    "population": "Educators",
+    "plain_definition": "Published full-time-equivalent teacher count.",
+    "technical_definition": "Published teacher FTE count.",
+    "official": true
   }
 ]

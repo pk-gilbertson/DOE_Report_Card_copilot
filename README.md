@@ -1,23 +1,21 @@
-# South Dakota Education Report Card v2
+# South Dakota Education Report Card v3
 
-Presentation-quality, no-build GitHub Pages prototype using a source-grounded 2021–22 pilot extract.
+Static, no-build, GitHub Pages-ready prototype.
 
 ## Deploy
-1. Upload the **contents of this folder** to the root of the GitHub repository.
-2. In **Settings → Pages**, choose **Deploy from a branch**.
-3. Select `main` and `/ (root)`.
-4. Save. Open the Pages URL after deployment completes.
+1. Delete the old repository files so stale JavaScript is not retained.
+2. Upload the **contents** of this folder to the repository root.
+3. In GitHub Settings → Pages, deploy `main` from `/ (root)`.
+4. After deployment, hard-refresh with `Ctrl+Shift+R`.
 
-No `.github` folder, npm install, framework, API key, or build step is required.
+## Routes
+`#home`, `#achievement`, `#success`, `#pathways`, `#schools`, `#explorer`, `#profile/{id}`, `#definitions`, `#methodology`, `#validation`, and `#downloads`.
 
-## Replace the earlier package
-Delete the older site files before uploading v2 so stale scripts are not retained. After deployment, hard-refresh with `Ctrl+Shift+R`.
+The reporting year is retained in the hash query, for example `#achievement?year=2021-2022`.
 
-## Local preview
-```bash
-python -m http.server 8000
-```
-Then open `http://localhost:8000`.
+## Data status
+- 2020–21 and 2021–22: source-grounded official pilot records.
+- 2022–23 through 2024–25: clearly labeled demonstration estimates because full workbook binaries were unavailable.
+- Perkins: clearly labeled synthetic demonstration data.
 
-## Data scope
-The site uses real published 2021–22 observations represented in the validated pilot extract. It includes South Dakota statewide records and selected Aberdeen district/school records. It does not invent missing CTE data or imply complete reporting parity.
+Do not publish as an official DOE product until source release, suppression, methodology, and multi-year comparability are reviewed.

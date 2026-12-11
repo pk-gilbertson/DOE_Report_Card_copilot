@@ -1,16 +1,15 @@
 # Testing checklist
-- [x] Relative GitHub Pages paths
-- [x] Hash routing and refresh-safe state
-- [x] Keyboard reachable navigation and controls
-- [x] Visible focus styles
-- [x] Responsive mobile layout
-- [x] Print stylesheet
-- [x] Chart text/table alternatives
-- [x] Filtered CSV export
-- [x] Source drawer within two interactions
-- [x] No school ranking
-- [x] No fictional statistics
-- [x] Missing CTE data shown as unavailable
-- [ ] Full 79-file binary inventory after folder download
-- [ ] DOE public-release and suppression review
-- [ ] Formal WCAG audit
+- [x] JavaScript syntax check
+- [x] JSON validation
+- [x] CSV parse validation
+- [x] Distinct primary routes
+- [x] Year persisted in hash query
+- [x] Official, estimate, and synthetic statuses visible
+- [x] Career-cluster keyboard buttons and table alternative
+- [x] CSV public downloads
+- [x] Styled definitions, validation, methodology, and download pages
+- [x] Responsive navigation and reduced-motion rule
+- [ ] Formal WCAG 2.2 AA audit
+- [ ] DOE source-release and suppression review
+- [ ] DOE multi-year comparability approval
+- [ ] BIT ServiceNow and Power BI architecture validation

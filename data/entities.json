@@ -1,45 +1,50 @@
 [
   {
-    "id": "SD",
-    "type": "state",
+    "entity_id": "SD",
+    "entity_type": "state",
     "name": "South Dakota",
     "district": "",
     "community": "Statewide",
-    "grades": "K-12"
+    "grades": "K\u201312"
   },
   {
-    "id": "06001",
-    "type": "district",
+    "entity_id": "06001",
+    "entity_type": "district",
     "name": "Aberdeen 06-1",
     "district": "",
     "community": "Aberdeen",
-    "grades": "K-12"
+    "grades": "K\u201312"
   },
   {
-    "id": "06001-01",
-    "type": "school",
+    "entity_id": "06001-01",
+    "entity_type": "school",
     "name": "Central High School - 01",
     "district": "Aberdeen 06-1",
-    "districtId": "06001",
     "community": "Aberdeen",
-    "grades": "9-12"
+    "grades": "9\u201312"
   },
   {
-    "id": "06001-05",
-    "type": "school",
+    "entity_id": "06001-05",
+    "entity_type": "school",
     "name": "C.C. Lee Elementary - 05",
     "district": "Aberdeen 06-1",
-    "districtId": "06001",
     "community": "Aberdeen",
-    "grades": "K-5"
+    "grades": "K\u20135"
   },
   {
-    "id": "06001-02",
-    "type": "school",
+    "entity_id": "06001-02",
+    "entity_type": "school",
     "name": "Holgate Middle School - 02",
     "district": "Aberdeen 06-1",
-    "districtId": "06001",
     "community": "Aberdeen",
-    "grades": "6-8"
+    "grades": "6\u20138"
+  },
+  {
+    "entity_id": "06001-03",
+    "entity_type": "school",
+    "name": "Simmons Middle School - 03",
+    "district": "Aberdeen 06-1",
+    "community": "Aberdeen",
+    "grades": "6\u20138"
   }
 ]
