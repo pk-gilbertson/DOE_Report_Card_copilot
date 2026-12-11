@@ -1,0 +1,2 @@
+# Source data staging
+Download approved public workbooks from the provided SharePoint folder into this directory without restructuring. Do not place credentials, student-level records, internal-only files, or PII here. Run `python scripts/build_public_extracts.py` from the repository root. The current site contains a validated pilot extract from accessible 2021–22 published records; it does not claim complete folder parity.

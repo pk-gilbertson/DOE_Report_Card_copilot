@@ -1,0 +1,65 @@
+[
+  {
+    "id": "ela",
+    "name": "English language arts proficiency",
+    "unit": "percent",
+    "definition": "Percentage of students in the reported group meeting the published proficiency definition.",
+    "population": "All Students"
+  },
+  {
+    "id": "math",
+    "name": "Mathematics proficiency",
+    "unit": "percent",
+    "definition": "Percentage of students in the reported group meeting the published mathematics proficiency definition.",
+    "population": "All Students"
+  },
+  {
+    "id": "science",
+    "name": "Science proficiency",
+    "unit": "percent",
+    "definition": "Percentage of students in the reported group meeting the published science proficiency definition.",
+    "population": "All Students"
+  },
+  {
+    "id": "attendance",
+    "name": "Attendance rate",
+    "unit": "percent",
+    "definition": "Published attendance rate for the reporting population.",
+    "population": "All Students"
+  },
+  {
+    "id": "grad",
+    "name": "On-time graduation rate",
+    "unit": "percent",
+    "definition": "Published on-time graduation rate for the reported cohort.",
+    "population": "All Students"
+  },
+  {
+    "id": "completion",
+    "name": "Completion rate",
+    "unit": "percent",
+    "definition": "Published high-school completion rate for the reported cohort.",
+    "population": "All Students"
+  },
+  {
+    "id": "ccr",
+    "name": "Assessment or coursework readiness",
+    "unit": "percent",
+    "definition": "Percentage meeting the published assessment or coursework readiness definition.",
+    "population": "All Students"
+  },
+  {
+    "id": "spending",
+    "name": "Total per-student expenditures",
+    "unit": "dollars",
+    "definition": "Published total per-student expenditures.",
+    "population": "Enrollment"
+  },
+  {
+    "id": "teachers",
+    "name": "Teachers count",
+    "unit": "count",
+    "definition": "Published full-time-equivalent teacher count.",
+    "population": "Educators"
+  }
+]

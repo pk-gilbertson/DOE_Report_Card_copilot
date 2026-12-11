@@ -1,16 +1,27 @@
-# Drag-and-drop GitHub Pages edition
+# South Dakota Education Report Card pilot
 
-This version requires no npm, Vite, React build, `.github` folder, workflow, or server.
+A no-build, GitHub Pages-ready civic data prototype.
 
-## Publish
-1. Delete the existing repository contents, or use a new repository.
-2. Upload the **contents of this folder** to the repository root. Do not upload the containing folder itself.
-3. Confirm the repository root contains `index.html`, `app.js`, `styles.css`, and `data/`.
-4. In GitHub: Settings → Pages → Build and deployment → **Deploy from a branch**.
-5. Select branch `main`, folder `/(root)`, then Save.
-6. Wait for the Pages deployment, then hard-refresh the site.
+## Deploy
+1. Upload the repository contents to the root of a GitHub repository.
+2. In Settings > Pages, select **Deploy from a branch** and choose the root of `main`.
+3. Open the generated Pages URL. No `.github` folder is required.
 
-The site uses hash routes such as `#schools`, so refreshes work on GitHub Pages. All asset paths are relative and work under a repository subdirectory.
+## Run locally
+Use a simple local static server because browsers often block JSON fetches from `file://`:
 
-## Important
-This is a prototype. Data is sample data and must not be used for reporting or decisions. Forms are nonfunctional. Replace content and data only after approval.
+```bash
+python -m http.server 8000
+```
+
+Then open `http://localhost:8000`.
+
+## Rebuild data preparation outputs
+Place approved public files in `source-data/`, then run:
+
+```bash
+python scripts/build_public_extracts.py
+```
+
+## Scope
+This package uses real, published 2021–22 values from the accessible source records for statewide results, Aberdeen 06-1, Central High School, C.C. Lee Elementary, and Holgate Middle School. It intentionally labels the package as a partial pilot extract. CTE/Perkins data was not accessible in the returned source set and is shown as unavailable, not simulated.

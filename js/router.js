@@ -1,0 +1,1 @@
+window.Router={go(){let [page,id]=location.hash.replace('#','').split('/');if(!page)page='home';if(page==='home')App.home();else if(page==='explore')App.explore();else if(page==='profile')App.profile(id);else if(page==='cte')App.cte();else if(page==='downloads')App.downloads();else App.home()}};

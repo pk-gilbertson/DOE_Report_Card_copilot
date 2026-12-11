@@ -1,0 +1,44 @@
+[
+  {
+    "id": "student-performance",
+    "file": "SDARC22_SubgroupResults_StudentPerformance.xlsx",
+    "sheet": "Export",
+    "note": "Retrieved from supplied SharePoint folder; statewide, Aberdeen and selected school records represented in this pilot."
+  },
+  {
+    "id": "school-environment",
+    "file": "SDARC22_SubgroupResults_SchoolEnvironment.xlsx",
+    "sheet": "Export",
+    "note": "Published attendance measures."
+  },
+  {
+    "id": "completion",
+    "file": "SDARC22_SubgroupResults_HighSchoolCompletion.xlsx",
+    "sheet": "Export",
+    "note": "Published completion and graduation measures."
+  },
+  {
+    "id": "readiness",
+    "file": "SDARC22_SubgroupResults_CollegeCareerReadiness.xlsx",
+    "sheet": "Export",
+    "note": "Published readiness measures."
+  },
+  {
+    "id": "spending",
+    "file": "SDARC22_SchoolExpenditures_PerPupilSpending.xlsx",
+    "sheet": "Export",
+    "note": "Published finance and enrollment fields."
+  },
+  {
+    "id": "staffing",
+    "file": "SDARC22_StaffingResults_EducatorQualifications.xlsx",
+    "sheet": "Export",
+    "note": "Published educator qualifications."
+  },
+  {
+    "id": "high-schools",
+    "file": "SDARC22_SchoolResults_HighSchools.xlsx",
+    "sheet": "Export",
+    "note": "Published high-school accountability result fields."
+  }
+]

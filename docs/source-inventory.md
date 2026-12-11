@@ -1,0 +1,2 @@
+# Source inventory
+Seven 2021–22 public workbooks are represented in the pilot extract: student performance, school environment, high-school completion, college and career readiness, per-pupil spending, educator qualifications, and high-school results. The SharePoint folder index reported 79 files, but full binary access to all source workbooks was not available in this execution context. See `data/source-inventory.json` and use the staging pipeline for full ingestion.
