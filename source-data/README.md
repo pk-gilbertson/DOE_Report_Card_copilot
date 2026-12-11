@@ -1,0 +1,1 @@
+Place approved public DOE workbooks here for ingestion. Do not commit restricted files, PII, credentials, or student-level records. The included browser data is a validated pilot extract, not a copy of the private SharePoint folder.

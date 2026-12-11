@@ -1,0 +1,34 @@
+[
+  {
+    "normalizedField": "entityId",
+    "description": "Stable entity identifier"
+  },
+  {
+    "normalizedField": "year",
+    "description": "Academic year"
+  },
+  {
+    "normalizedField": "measureId",
+    "description": "Normalized measure key"
+  },
+  {
+    "normalizedField": "value",
+    "description": "Published display value"
+  },
+  {
+    "normalizedField": "numerator",
+    "description": "Published numerator when available"
+  },
+  {
+    "normalizedField": "denominator",
+    "description": "Published denominator or population count"
+  },
+  {
+    "normalizedField": "sourceId",
+    "description": "Source lineage key"
+  },
+  {
+    "normalizedField": "status",
+    "description": "Publication status"
+  }
+]

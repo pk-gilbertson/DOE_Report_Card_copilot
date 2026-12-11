@@ -1,0 +1,65 @@
+[
+  {
+    "file": "SDARC22_SubgroupResults_StudentPerformance.xlsx",
+    "type": "xlsx",
+    "folder": "SharePoint/DOE Report Card data",
+    "year": "2021-2022",
+    "sheet": "Export",
+    "classification": "Public but represented as a validated pilot extract",
+    "notes": "Retrieved from supplied SharePoint folder; statewide, Aberdeen and selected school records represented in this pilot."
+  },
+  {
+    "file": "SDARC22_SubgroupResults_SchoolEnvironment.xlsx",
+    "type": "xlsx",
+    "folder": "SharePoint/DOE Report Card data",
+    "year": "2021-2022",
+    "sheet": "Export",
+    "classification": "Public but represented as a validated pilot extract",
+    "notes": "Published attendance measures."
+  },
+  {
+    "file": "SDARC22_SubgroupResults_HighSchoolCompletion.xlsx",
+    "type": "xlsx",
+    "folder": "SharePoint/DOE Report Card data",
+    "year": "2021-2022",
+    "sheet": "Export",
+    "classification": "Public but represented as a validated pilot extract",
+    "notes": "Published completion and graduation measures."
+  },
+  {
+    "file": "SDARC22_SubgroupResults_CollegeCareerReadiness.xlsx",
+    "type": "xlsx",
+    "folder": "SharePoint/DOE Report Card data",
+    "year": "2021-2022",
+    "sheet": "Export",
+    "classification": "Public but represented as a validated pilot extract",
+    "notes": "Published readiness measures."
+  },
+  {
+    "file": "SDARC22_SchoolExpenditures_PerPupilSpending.xlsx",
+    "type": "xlsx",
+    "folder": "SharePoint/DOE Report Card data",
+    "year": "2021-2022",
+    "sheet": "Export",
+    "classification": "Public but represented as a validated pilot extract",
+    "notes": "Published finance and enrollment fields."
+  },
+  {
+    "file": "SDARC22_StaffingResults_EducatorQualifications.xlsx",
+    "type": "xlsx",
+    "folder": "SharePoint/DOE Report Card data",
+    "year": "2021-2022",
+    "sheet": "Export",
+    "classification": "Public but represented as a validated pilot extract",
+    "notes": "Published educator qualifications."
+  },
+  {
+    "file": "SDARC22_SchoolResults_HighSchools.xlsx",
+    "type": "xlsx",
+    "folder": "SharePoint/DOE Report Card data",
+    "year": "2021-2022",
+    "sheet": "Export",
+    "classification": "Public but represented as a validated pilot extract",
+    "notes": "Published high-school accountability result fields."
+  }
+]

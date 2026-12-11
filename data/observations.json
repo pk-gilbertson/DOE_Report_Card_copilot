@@ -1,0 +1,278 @@
+[
+  {
+    "entityId": "SD",
+    "year": "2021-2022",
+    "measureId": "ela",
+    "value": 51.39,
+    "numerator": 36169,
+    "denominator": 70388,
+    "sourceId": "student-performance",
+    "status": "official"
+  },
+  {
+    "entityId": "SD",
+    "year": "2021-2022",
+    "measureId": "math",
+    "value": 42.75,
+    "numerator": 30112,
+    "denominator": 70435,
+    "sourceId": "student-performance",
+    "status": "official"
+  },
+  {
+    "entityId": "SD",
+    "year": "2021-2022",
+    "measureId": "science",
+    "value": 42.33,
+    "numerator": 12472,
+    "denominator": 29467,
+    "sourceId": "student-performance",
+    "status": "official"
+  },
+  {
+    "entityId": "SD",
+    "year": "2021-2022",
+    "measureId": "attendance",
+    "value": 78.41,
+    "numerator": 115476,
+    "denominator": 147264,
+    "sourceId": "school-environment",
+    "status": "official"
+  },
+  {
+    "entityId": "SD",
+    "year": "2021-2022",
+    "measureId": "grad",
+    "value": 82.15,
+    "numerator": 8337,
+    "denominator": 10148,
+    "sourceId": "completion",
+    "status": "official"
+  },
+  {
+    "entityId": "SD",
+    "year": "2021-2022",
+    "measureId": "completion",
+    "value": 90.37,
+    "numerator": 8862,
+    "denominator": 9806,
+    "sourceId": "completion",
+    "status": "official"
+  },
+  {
+    "entityId": "SD",
+    "year": "2021-2022",
+    "measureId": "ccr",
+    "value": 73.15,
+    "numerator": 6765,
+    "denominator": 9248,
+    "sourceId": "readiness",
+    "status": "official"
+  },
+  {
+    "entityId": "SD",
+    "year": "2021-2022",
+    "measureId": "spending",
+    "value": 10933,
+    "numerator": null,
+    "denominator": 137692,
+    "sourceId": "spending",
+    "status": "official"
+  },
+  {
+    "entityId": "SD",
+    "year": "2021-2022",
+    "measureId": "teachers",
+    "value": 10005.2,
+    "numerator": null,
+    "denominator": null,
+    "sourceId": "staffing",
+    "status": "official"
+  },
+  {
+    "entityId": "06001",
+    "year": "2021-2022",
+    "measureId": "ela",
+    "value": 55.09,
+    "numerator": 1213,
+    "denominator": 2202,
+    "sourceId": "student-performance",
+    "status": "official"
+  },
+  {
+    "entityId": "06001",
+    "year": "2021-2022",
+    "measureId": "math",
+    "value": 45.78,
+    "numerator": 1008,
+    "denominator": 2202,
+    "sourceId": "student-performance",
+    "status": "official"
+  },
+  {
+    "entityId": "06001",
+    "year": "2021-2022",
+    "measureId": "science",
+    "value": 41.73,
+    "numerator": 406,
+    "denominator": 973,
+    "sourceId": "student-performance",
+    "status": "official"
+  },
+  {
+    "entityId": "06001",
+    "year": "2021-2022",
+    "measureId": "attendance",
+    "value": 79.37,
+    "numerator": 3689,
+    "denominator": 4648,
+    "sourceId": "school-environment",
+    "status": "official"
+  },
+  {
+    "entityId": "06001",
+    "year": "2021-2022",
+    "measureId": "grad",
+    "value": 82.63,
+    "numerator": 276,
+    "denominator": 334,
+    "sourceId": "completion",
+    "status": "official"
+  },
+  {
+    "entityId": "06001",
+    "year": "2021-2022",
+    "measureId": "completion",
+    "value": 90.31,
+    "numerator": 289,
+    "denominator": 320,
+    "sourceId": "completion",
+    "status": "official"
+  },
+  {
+    "entityId": "06001",
+    "year": "2021-2022",
+    "measureId": "ccr",
+    "value": 73.8,
+    "numerator": 231,
+    "denominator": 313,
+    "sourceId": "readiness",
+    "status": "official"
+  },
+  {
+    "entityId": "06001",
+    "year": "2021-2022",
+    "measureId": "spending",
+    "value": 9242,
+    "numerator": null,
+    "denominator": 4429,
+    "sourceId": "spending",
+    "status": "official"
+  },
+  {
+    "entityId": "06001-01",
+    "year": "2021-2022",
+    "measureId": "ela",
+    "value": 66.22,
+    "numerator": null,
+    "denominator": 296,
+    "sourceId": "high-schools",
+    "status": "official"
+  },
+  {
+    "entityId": "06001-01",
+    "year": "2021-2022",
+    "measureId": "math",
+    "value": 42.23,
+    "numerator": null,
+    "denominator": 296,
+    "sourceId": "high-schools",
+    "status": "official"
+  },
+  {
+    "entityId": "06001-01",
+    "year": "2021-2022",
+    "measureId": "grad",
+    "value": 82.88,
+    "numerator": 276,
+    "denominator": 333,
+    "sourceId": "completion",
+    "status": "official"
+  },
+  {
+    "entityId": "06001-01",
+    "year": "2021-2022",
+    "measureId": "completion",
+    "value": 90.6,
+    "numerator": 289,
+    "denominator": 319,
+    "sourceId": "completion",
+    "status": "official"
+  },
+  {
+    "entityId": "06001-01",
+    "year": "2021-2022",
+    "measureId": "ccr",
+    "value": 74.04,
+    "numerator": null,
+    "denominator": 312,
+    "sourceId": "high-schools",
+    "status": "official"
+  },
+  {
+    "entityId": "06001-01",
+    "year": "2021-2022",
+    "measureId": "spending",
+    "value": 8579,
+    "numerator": null,
+    "denominator": 1413,
+    "sourceId": "spending",
+    "status": "official"
+  },
+  {
+    "entityId": "06001-01",
+    "year": "2021-2022",
+    "measureId": "teachers",
+    "value": 79.25,
+    "sourceId": "staffing",
+    "status": "official"
+  },
+  {
+    "entityId": "06001-05",
+    "year": "2021-2022",
+    "measureId": "ela",
+    "value": 72.78,
+    "numerator": 123,
+    "denominator": 169,
+    "sourceId": "student-performance",
+    "status": "official"
+  },
+  {
+    "entityId": "06001-05",
+    "year": "2021-2022",
+    "measureId": "math",
+    "value": 74.56,
+    "numerator": 126,
+    "denominator": 169,
+    "sourceId": "student-performance",
+    "status": "official"
+  },
+  {
+    "entityId": "06001-05",
+    "year": "2021-2022",
+    "measureId": "spending",
+    "value": 9481,
+    "denominator": 366,
+    "sourceId": "spending",
+    "status": "official"
+  },
+  {
+    "entityId": "06001-02",
+    "year": "2021-2022",
+    "measureId": "spending",
+    "value": 9174,
+    "denominator": 511,
+    "sourceId": "spending",
+    "status": "official"
+  }
+]

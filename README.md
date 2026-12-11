@@ -1,16 +1,23 @@
-# Drag-and-drop GitHub Pages edition
+# South Dakota Education Report Card v2
 
-This version requires no npm, Vite, React build, `.github` folder, workflow, or server.
+Presentation-quality, no-build GitHub Pages prototype using a source-grounded 2021–22 pilot extract.
 
-## Publish
-1. Delete the existing repository contents, or use a new repository.
-2. Upload the **contents of this folder** to the repository root. Do not upload the containing folder itself.
-3. Confirm the repository root contains `index.html`, `app.js`, `styles.css`, and `data/`.
-4. In GitHub: Settings → Pages → Build and deployment → **Deploy from a branch**.
-5. Select branch `main`, folder `/(root)`, then Save.
-6. Wait for the Pages deployment, then hard-refresh the site.
+## Deploy
+1. Upload the **contents of this folder** to the root of the GitHub repository.
+2. In **Settings → Pages**, choose **Deploy from a branch**.
+3. Select `main` and `/ (root)`.
+4. Save. Open the Pages URL after deployment completes.
 
-The site uses hash routes such as `#schools`, so refreshes work on GitHub Pages. All asset paths are relative and work under a repository subdirectory.
+No `.github` folder, npm install, framework, API key, or build step is required.
 
-## Important
-This is a prototype. Data is sample data and must not be used for reporting or decisions. Forms are nonfunctional. Replace content and data only after approval.
+## Replace the earlier package
+Delete the older site files before uploading v2 so stale scripts are not retained. After deployment, hard-refresh with `Ctrl+Shift+R`.
+
+## Local preview
+```bash
+python -m http.server 8000
+```
+Then open `http://localhost:8000`.
+
+## Data scope
+The site uses real published 2021–22 observations represented in the validated pilot extract. It includes South Dakota statewide records and selected Aberdeen district/school records. It does not invent missing CTE data or imply complete reporting parity.

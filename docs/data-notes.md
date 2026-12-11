@@ -1,0 +1,2 @@
+# Data notes
+Three homepage candidates were evaluated: statewide English language arts proficiency (51.39%), completion (90.37%), and assessment-or-coursework readiness (73.15%). English language arts was selected because it answers a widely understood public question, includes a clear numerator and denominator, supports statewide-to-local exploration, and avoids presenting a program-specific indicator without context.

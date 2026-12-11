@@ -1,0 +1,16 @@
+# Testing checklist
+- [x] Relative GitHub Pages paths
+- [x] Hash routing and refresh-safe state
+- [x] Keyboard reachable navigation and controls
+- [x] Visible focus styles
+- [x] Responsive mobile layout
+- [x] Print stylesheet
+- [x] Chart text/table alternatives
+- [x] Filtered CSV export
+- [x] Source drawer within two interactions
+- [x] No school ranking
+- [x] No fictional statistics
+- [x] Missing CTE data shown as unavailable
+- [ ] Full 79-file binary inventory after folder download
+- [ ] DOE public-release and suppression review
+- [ ] Formal WCAG audit

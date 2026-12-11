@@ -1,0 +1,45 @@
+[
+  {
+    "id": "SD",
+    "type": "state",
+    "name": "South Dakota",
+    "district": "",
+    "community": "Statewide",
+    "grades": "K-12"
+  },
+  {
+    "id": "06001",
+    "type": "district",
+    "name": "Aberdeen 06-1",
+    "district": "",
+    "community": "Aberdeen",
+    "grades": "K-12"
+  },
+  {
+    "id": "06001-01",
+    "type": "school",
+    "name": "Central High School - 01",
+    "district": "Aberdeen 06-1",
+    "districtId": "06001",
+    "community": "Aberdeen",
+    "grades": "9-12"
+  },
+  {
+    "id": "06001-05",
+    "type": "school",
+    "name": "C.C. Lee Elementary - 05",
+    "district": "Aberdeen 06-1",
+    "districtId": "06001",
+    "community": "Aberdeen",
+    "grades": "K-5"
+  },
+  {
+    "id": "06001-02",
+    "type": "school",
+    "name": "Holgate Middle School - 02",
+    "district": "Aberdeen 06-1",
+    "districtId": "06001",
+    "community": "Aberdeen",
+    "grades": "6-8"
+  }
+]

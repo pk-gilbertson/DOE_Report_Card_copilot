@@ -1,0 +1,18 @@
+[
+  {
+    "id": "ela",
+    "headline": "Just over half of students in the published statewide group met the English language arts proficiency definition.",
+    "measureId": "ela",
+    "selected": true
+  },
+  {
+    "id": "completion",
+    "headline": "Nine in ten students in the published statewide cohort completed high school.",
+    "measureId": "completion"
+  },
+  {
+    "id": "ccr",
+    "headline": "Nearly three in four students met the assessment or coursework readiness definition.",
+    "measureId": "ccr"
+  }
+]

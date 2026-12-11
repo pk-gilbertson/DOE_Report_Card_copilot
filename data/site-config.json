@@ -1,0 +1,49 @@
+{
+  "featured": {
+    "entityId": "SD",
+    "measureId": "ela"
+  },
+  "demoEntities": [
+    "SD",
+    "06001",
+    "06001-01"
+  ],
+  "topics": [
+    {
+      "id": "achievement",
+      "kicker": "Student achievement",
+      "title": "How are students doing across South Dakota?",
+      "copy": "Explore English language arts, mathematics and science results, then follow the same question into a district or school.",
+      "measures": [
+        "ela",
+        "math",
+        "science"
+      ],
+      "accent": "sky"
+    },
+    {
+      "id": "success",
+      "kicker": "Success after high school",
+      "title": "What happens as students finish high school?",
+      "copy": "Understand graduation, completion and readiness as distinct measures with their reporting populations kept visible.",
+      "measures": [
+        "grad",
+        "completion",
+        "ccr"
+      ],
+      "accent": "gold"
+    },
+    {
+      "id": "conditions",
+      "kicker": "Conditions for learning",
+      "title": "What context helps explain the results?",
+      "copy": "View attendance, staffing and spending as context rather than a score or ranking.",
+      "measures": [
+        "attendance",
+        "teachers",
+        "spending"
+      ],
+      "accent": "green"
+    }
+  ]
+}

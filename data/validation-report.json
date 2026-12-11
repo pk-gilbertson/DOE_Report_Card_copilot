@@ -1,0 +1,14 @@
+{
+  "status": "pass_with_limitations",
+  "checks": {
+    "percent_range": "pass",
+    "numerator_denominator": "pass for represented observations",
+    "suppression": "asterisk preserved as suppression in ingestion rules",
+    "duplicate_keys": "pass for pilot extract"
+  },
+  "limitations": [
+    "Folder index reported 79 files, but direct binary access to all workbooks was not available in this execution context.",
+    "Pilot data is a source-grounded slice, not complete reporting parity.",
+    "CTE/Perkins data was not accessible in the returned file set."
+  ]
+}
